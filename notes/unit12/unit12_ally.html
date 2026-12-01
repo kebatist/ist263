@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ally's Notes</title>
+  <style>
+    .skip{
+        background-color: #ff5d12;
+        padding: 8px;
+        border: 2px solid #022355;
+        position: absolute; /* position relative to top left of viewport*/
+        left: -999px; /* pushes item off screen */
+        top:10px;
+    }
+    .skip:focus{ /* focuses on the skip link when tabbed to */
+        left: 10px;
+    }
+    
+  </style>
+</head> 
+<body>  
+    <h1> Accesibility </h1>
+    <a href="#skip" class="skip">Skip to main content</a>
+    <nav> 
+        <a href="https://amazon.com" tabindex="3">Amazon</a> <br>
+        <a href="https://www.google.com/" tabindex="2">Google</a> <br>
+        <a href="https://www.ebay.com/" tabindex="1">eBay</a>
+    </nav>
+    <p> lore ipsum dolor sit amet. lorem ispum long dolor sit amet. </p>
+    <p> lore ipsum dolor sit amet. lorem ispum long dolor sit amet. </p>
+    <p> lore ipsum dolor sit amet. lorem ispum long dolor sit amet. </p>
+    <p> lore ipsum dolor sit amet. lorem ispum long dolor sit amet. </p>
+    <p id="skip">Main content starts here.</p>
+
+</body>
+
+</html>
