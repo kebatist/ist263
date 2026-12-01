@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lab 12 Slideshow</title>
     <style>
-        /* ===== Provided styles (keep whatever your practice file already has) ===== */
         body {
             background-color: black;
             color: white;
@@ -26,13 +25,11 @@
             cursor: pointer;
         }
 
-        /* ===== Step 1: hide every planet and its text except Mercury ===== */
         #venus, #earth, #mars, #jupiter, #saturn, #uranus, #neptune,
         #venusinfo, #earthinfo, #marsinfo, #jupiterinfo, #saturninfo, #uranusinfo, #neptuneinfo {
             display: none;
         }
 
-        /* ===== Step 2: layout using only float and clear ===== */
         #planets {
             float: left;
         }
@@ -45,7 +42,6 @@
     </style>
 
     <script>
-        /* Steps 4-6: turn off every planet image and every planet text */
         function PlanetsOff() {
             document.getElementById('mercury').style.display = 'none';
             document.getElementById('venus').style.display = 'none';
@@ -65,8 +61,6 @@
             document.getElementById('uranusinfo').style.display = 'none';
             document.getElementById('neptuneinfo').style.display = 'none';
         }
-
-        /* Steps 7-8: turn on one planet image and its text */
         function MercuryOn() {
             document.getElementById('mercury').style.display = 'block';
             document.getElementById('mercuryinfo').style.display = 'block';
@@ -103,7 +97,6 @@
 </head>
 <body>
 
-    <!-- Large planet images -->
     <div id="planets">
         <img src="https://laferger.github.io/ist263/images/mecury.jpg" alt="mercury" id="mercury">
         <img src="https://laferger.github.io/ist263/images/venus.jpg" alt="venus" id="venus">
@@ -115,7 +108,6 @@
         <img src="https://laferger.github.io/ist263/images/neptune.jpg" alt="neptune" id="neptune">
     </div>
 
-    <!-- Planet text -->
     <div id="planetinfo">
         <h1>Planets Slideshow</h1>
 
@@ -160,7 +152,6 @@
         </div>
     </div>
 
-    <!-- Thumbnails: Steps 3 and 9 -->
     <div id="thumbnails">
         <img src="https://laferger.github.io/ist263/images/mecury.jpg" alt="mercury" id="mercurythumb" onclick="PlanetsOff(); MercuryOn();">
         <img src="https://laferger.github.io/ist263/images/venus.jpg" alt="venus" id="venusthumb" onclick="PlanetsOff(); VenusOn();">
