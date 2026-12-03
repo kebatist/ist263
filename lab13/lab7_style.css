@@ -53,4 +53,6 @@ nav a:hover{
 .skip:focus {
     position: static; /* or left: 10px; top: 10px; */
 }
-
+a{
+    color: #f7ecf4;
+}
