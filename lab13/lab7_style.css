@@ -45,3 +45,12 @@ nav a:hover{
 .title{
     text-align: center;
 }
+.skip {
+    position: absolute;
+    left: -999px;
+}
+
+.skip:focus {
+    position: static; /* or left: 10px; top: 10px; */
+}
+
