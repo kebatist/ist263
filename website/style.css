@@ -47,18 +47,15 @@ img {
 }
 
 .skip-link {
-  position: absolute;
-  z-index: 2;
-  top: 0.75rem;
-  left: 0.75rem;
+  display: inline-block;
+  margin: 0.75rem;
   padding: 0.5rem 0.75rem;
-  transform: translateY(-180%);
+  border: 2px solid var(--color-heading);
+  border-radius: 0.25rem;
   background: var(--color-heading);
   color: var(--color-paper);
-}
-
-.skip-link:focus {
-  transform: translateY(0);
+  font-weight: 700;
+  text-decoration: none;
 }
 
 .site-header {

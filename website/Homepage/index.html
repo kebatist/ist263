@@ -3,11 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Clairo and Lizzy McAlpine biographies, albums, and favorite songs.">
   <title>Music Is My Lucky Charm</title>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header">
     <a class="site-title" href="index.html">music is my lucky<br>charm</a>
@@ -21,18 +22,21 @@
     </nav>
   </header>
 
-  <main class="home-main" id="main-content">
+  <main class="home-main" id="main-content" tabindex="-1">
 
     <section class="featured-images" id="featured-artists" aria-label="Featured artists">
       <a class="featured-card" href="../Clairo/clairoabout.html">
-        <img src="../clairo-featured.png" alt="Clairo performing on stage">
+        <img src="../clairo-featured.jpg" alt="Clairo reclining against a green backdrop">
         <span>Clairo</span>
       </a>
       <a class="featured-card" href="../Lizzy/lizzyabout.html">
-        <img src="../Lizzy/lizzy-about-image.jpg" alt="Portrait of Lizzy McAlpine">
+        <img src="../Lizzy/lizzy-about-image.jpg" alt="Lizzy McAlpine reclining on a floral sofa">
         <span>Lizzy McAlpine</span>
       </a>
     </section>
+    <div class="featured-controls" hidden>
+      <button class="image-size-toggle" id="image-size-toggle" type="button" aria-pressed="false">Use compact images</button>
+    </div>
 
     <section class="intro" aria-labelledby="intro-heading">
       <p class="eyebrow">Indie pop, folk &amp; R&amp;B</p>
