@@ -422,6 +422,21 @@ img {
   font-size: 0.95rem;
 }
 
+.site-footer {
+  padding: 1.25rem clamp(1rem, 5vw, 4rem);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-panel);
+  text-align: center;
+}
+
+.site-footer p {
+  max-width: 48rem;
+  margin: 0 auto;
+  color: var(--color-ink);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
 @media (max-width: 48rem) {
   .site-header {
     padding-right: 1rem;

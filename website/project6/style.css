@@ -205,9 +205,12 @@ main {
 }
 
 .site-footer p {
-  margin: 0 0 0.35rem;
+  max-width: 48rem;
+  margin: 0 auto 0.35rem;
   color: var(--color-heading);
   font-family: var(--font-heading);
+  font-size: 0.85rem;
+  line-height: 1.5;
 }
 
 @media (max-width: 48rem) {
